@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f7f7f7;
+}
+
+header {
+    width: 40%;
+    height: 120px;
+    margin: 50px auto;
+    border: 3px solid #5ab0e8;
+    background-color: #00c9c9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: white;
+    font-size: 2rem;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+}
+
+.search-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bi-binoculars-fill {
+    color: white;
+}
+
+.keyword {
+    min-height: 40px;
+    min-width: 300px;
+    padding: 5px 10px;
+    outline: none;
+    border: 2px solid #5ab0e8;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-right: none;
+    font-size: 1rem;
+}
+
+.search-button {
+    outline: none;
+    cursor: pointer;
+    min-height: 40px;
+    padding: 5px 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border: 2px solid #5ab0e8;
+    border-left: none;
+    background-color: #00c9c9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-button:hover {
+    background-color: #00b3b3;
+}
+
+.search-button img {
+    width: 16px;
+    height: 16px;
+}
+
+.results {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.result-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    width: fit-content;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    word-break: break-all;
+    background-color: #fff;
+    width: 600px;
+    max-height: 450px;
+    @media only screen and (max-width: 600px) {
+        width: 250px;
+    }
+}
+
+.result-card:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card-image {
+    object-fit: cover;
+    width: 100%;
+    max-height: 400px;
+    @media only screen and (max-width: 600px) {
+        width: 300px;
+    }
+}
+
+.card-description {
+    padding: 10px;
+    background-color: #fff;
+    font-size: 0.9rem;
+    color: #333;
+    text-align: center;
+    text-decoration: none;
+}
+
+#show-more-blyat {
+    justify-content: center;
+    align-items: center;
+}
+
+#show-more {
+    background-color: #00c9c9;
+    border: 3px solid #5ab0e8;
+    color: #fff;
+    margin: 30px;
+    padding: 16px 32px;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
